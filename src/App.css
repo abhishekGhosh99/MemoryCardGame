@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --primary-color: #f0f0f0;
+  --secondary-color: #060606;
+
+  /* font family */
+  --font-family:
+    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+  /* bg color */
+  --bg-color: #232323;
+
+  /* padding */
+  --padding-s: 10px 20px;
+  --padding-m: 15px 30px;
+  --padding-l: 20px 40px;
+  --padding-xl: 25px 50px;
+  --padding-xxl: 30px 60px;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-image: url(/public/bg.jpg);
+  background-size: cover;
+  background-position: center;
+  color: var(--primary-color);
+  font-family: var(--font-family);
+}
